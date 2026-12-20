@@ -532,8 +532,8 @@ html.dark section.bg-slate-100,
 }
 
 .site-hero-portrait {
-  width: 13rem;
-  height: 13rem;
+  width: 14rem;
+  height: 14rem;
   padding: 0.25rem;
   border-radius: 1.25rem;
   background: linear-gradient(135deg, #2563eb, #9333ea, #ec4899);
@@ -1044,8 +1044,8 @@ html:not(.dark) #mobile-menu {
   }
 
   .site-hero-portrait {
-    width: 11rem;
-    height: 11rem;
+    width: 12rem;
+    height: 12rem;
   }
 
   .site-contribution-item {
